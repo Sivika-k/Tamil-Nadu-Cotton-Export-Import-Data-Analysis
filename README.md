@@ -149,7 +149,6 @@ to understand market trends, identify business opportunities, and make data-driv
 - SQL Queries
 - Python Notebook
 - Power BI Dashboard (.pbix)
-- Dashboard Screenshots
 - Project Report
 
 ---
