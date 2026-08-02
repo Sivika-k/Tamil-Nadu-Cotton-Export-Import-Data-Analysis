@@ -117,26 +117,6 @@ Created interactive dashboards including:
 
 ---
 
-# 📈 Dashboard Preview
-
-## Consolidated Dashboard
-
-![Consolidated Dashboard](Dashboard_Screenshots/Consolidated_Dashboard.png)
-
----
-
-## Export Dashboard
-
-![Export Dashboard](Dashboard_Screenshots/Export_Dashboard.png)
-
----
-
-## Import Dashboard
-
-![Import Dashboard](Dashboard_Screenshots/Import_Dashboard.png)
-
----
-
 # 📌 Key Insights
 
 - Identified top exporting and importing districts.
